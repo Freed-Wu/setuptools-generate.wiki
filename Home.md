@@ -1,10 +1,11 @@
 ## Example projects using this package
 
-- [translate-shell](https://github.com/Freed-Wu/translate-shell)
+- [py-doq](https://github.com/heavenshell/py-doq)
 - [mulimgviewer](https://github.com/nachifur/mulimgviewer)
+- [translate-shell](https://github.com/Freed-Wu/translate-shell)
 - [repl-python-wakatime](https://github.com/wakatime/repl-python-wakatime)
 - [repl-python-codestats](https://github.com/Freed-Wu/repl-python-codestats)
-- [autoconf-language-server](https://github.com/Freed-Wu/autoconf-language-server)
+- [autotools-language-server](https://github.com/Freed-Wu/autotools-language-server)
 - [bitbake-language-server](https://github.com/Freed-Wu/bitbake-language-server)
 - [pkgbuild-language-server](https://github.com/Freed-Wu/pkgbuild-language-server)
 - [portage-language-server](https://github.com/Freed-Wu/portage-language-server)
